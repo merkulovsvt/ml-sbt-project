@@ -1,0 +1,7 @@
+.venv/
+.build/
+data/
+presentation/
+.ipynb_checkpoints/
+catboost_info/
+figures/
